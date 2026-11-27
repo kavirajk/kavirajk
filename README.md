@@ -1,8 +1,8 @@
 ### About me 👋
 - An Engineer! 
-- I do Server stuff!
+- I do Database stuff @ClickHouse!
 - Love making programs faster!
-- Rust is my current favorite language! :crab:
+- C++ and Rust are my current favorite languages!
 <!--
 **kavirajk/kavirajk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
